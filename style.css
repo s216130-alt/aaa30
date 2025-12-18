@@ -1,0 +1,146 @@
+/* ===== 基本設定 ===== */
+* {
+    box-sizing: border-box;
+  }
+  
+  body {
+    margin: 0;
+    font-family: 'Press Start 2P', 'Courier New', monospace;
+    background: #000;
+    color: #fff;
+    line-height: 1.6;
+  }
+  
+  /* ===== 標頭 ===== */
+  .site-header {
+    text-align: center;
+    padding: 2rem 1rem;
+    border-bottom: 4px solid #0ff;
+    box-shadow: 0 0 20px #0ff;
+  }
+  
+  .site-header h1 {
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  .subtitle {
+    color: #0ff;
+    font-size: 0.7rem;
+  }
+  
+  /* ===== 版面 ===== */
+  .container {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 1.5rem;
+  }
+  
+  .intro,
+  .game-intro {
+    margin-bottom: 2rem;
+  }
+  
+  /* ===== 遊戲列表 ===== */
+  .game-list h2,
+  .specs h2,
+  .game-embed h2 {
+    color: #ff0;
+    margin-bottom: 1rem;
+  }
+  
+  .pixel-list {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .pixel-list li {
+    margin-bottom: 1rem;
+  }
+  
+  .pixel-list a {
+    display: inline-block;
+    padding: 0.75rem 1rem;
+    border: 3px solid #fff;
+    text-decoration: none;
+    color: #fff;
+    box-shadow: 4px 4px 0 #0ff;
+    transition: all 0.2s ease;
+  }
+  
+  .pixel-list a:hover {
+    background: #0ff;
+    color: #000;
+    box-shadow: 0 0 10px #0ff;
+  }
+  
+  /* ===== 表格 ===== */
+  .spec-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.65rem;
+  }
+  
+  .spec-table th,
+  .spec-table td {
+    border: 2px solid #fff;
+    padding: 0.6rem;
+    vertical-align: top;
+  }
+  
+  .spec-table th {
+    width: 30%;
+    background: #111;
+    color: #0ff;
+  }
+  
+  /* ===== iframe ===== */
+  .iframe-wrapper {
+    position: relative;
+    width: 100%;
+    padding-top: 75%;
+    border: 4px solid #fff;
+    box-shadow: inset 0 0 20px #0ff;
+  }
+  
+  .iframe-wrapper iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+    background: #000;
+  }
+  
+  /* ===== 返回導覽 ===== */
+  .back-nav {
+    margin-top: 2rem;
+    text-align: center;
+  }
+  
+  .back-nav a {
+    color: #0ff;
+    text-decoration: none;
+  }
+  
+  /* ===== 頁尾 ===== */
+  .site-footer {
+    text-align: center;
+    padding: 1rem;
+    font-size: 0.6rem;
+    border-top: 2px solid #0ff;
+    margin-top: 3rem;
+  }
+  
+  /* ===== 響應式 ===== */
+  @media (max-width: 600px) {
+    body {
+      font-size: 12px;
+    }
+  
+    .site-header h1 {
+      font-size: 1rem;
+    }
+  }
+  
